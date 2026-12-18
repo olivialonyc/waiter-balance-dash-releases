@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Waiter Balance Dash — TinkerCraft ESP32 Firmware</title>
+  <meta name="description" content="Busy cafe waiter tilt-balance game where QMI8658 6-axis IMU physics keep wobbling plates, teacups, and sundaes steady, with Dash & Catch touch buttons and ESP-NOW tray relay mode. Built for Waveshare ESP32-S3-Touch-LCD-1.83 smartwatch (240x284 ST7789P, CST816D touch, QMI8658 IMU)." />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #0b1120; color: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px 64px; text-align: center; }
+    .badge { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .04em; background: rgba(245,158,11,.18); color: #fcd34d; border: 1px solid rgba(245,158,11,.45); }
+    h1 { font-size: 40px; margin: 18px 0 8px; }
+    .tag { color: #94a3b8; font-size: 18px; margin: 0 auto 18px; max-width: 560px; }
+    .accent { height: 4px; width: 72px; border-radius: 4px; background: #F59E0B; margin: 0 auto 22px; }
+    .card { background: #111827; border: 1px solid #1f2937; border-radius: 20px; padding: 22px 24px; margin: 22px auto; max-width: 720px; text-align: left; }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; color: #94a3b8; font-size: 14px; }
+    .shots { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+    .shots img { width: 210px; border-radius: 18px; border: 2px solid #1f2937; box-shadow: 0 14px 34px rgba(0,0,0,.55); }
+    .cta { display: inline-block; margin-top: 26px; padding: 13px 30px; border-radius: 14px; background: #F59E0B; color: #0b1120; font-weight: 800; text-decoration: none; }
+    code { color: #e2e8f0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">TINKERCRAFT METHOD A · ESP32 FIRMWARE</span>
+    <h1>🍽️ Waiter Balance Dash</h1>
+    <p class="tag">Tilt to balance. Tap Dash &amp; Catch. Pass the tray.</p>
+    <div class="accent"></div>
+    <p style="max-width:640px;margin:0 auto;color:#cbd5e1">Busy cafe waiter tilt-balance game where QMI8658 6-axis IMU physics keep wobbling plates, teacups, and sundaes steady, with Dash &amp; Catch touch buttons and ESP-NOW tray relay mode. Built for Waveshare ESP32-S3-Touch-LCD-1.83 smartwatch (240x284 ST7789P, CST816D touch, QMI8658 IMU).</p>
+    <a class="cta" href="https://tinkercraft.xyz/a/waiter-balance-dash">Get it on TinkerCraft</a>
+    <div class="shots">
+      <img src="screenshots/1.png" alt="Waiter Balance Dash screenshot 1" />
+      <img src="screenshots/2.png" alt="Waiter Balance Dash screenshot 2" />
+      <img src="screenshots/3.png" alt="Waiter Balance Dash screenshot 3" />
+      <img src="screenshots/4.png" alt="Waiter Balance Dash screenshot 4" />
+      <img src="screenshots/5.png" alt="Waiter Balance Dash screenshot 5" />
+    </div>
+    <div class="card">
+      <h3>Target hardware</h3>
+      <p>Waveshare ESP32-S3-Touch-LCD-1.83 smartwatch — 240×284 ST7789P display, CST816D touch, QMI8658 6-axis IMU, AXP2101 PMIC and ES8311 speaker codec.</p>
+    </div>
+    <div class="card">
+      <h3>Private source, attested firmware</h3>
+      <p>The firmware source lives in a private GitHub repository. Pushes compile the <code>.bin</code> on TinkerCraft's pinned builder, which attests the binary over GitHub OIDC and publishes the signed release. This page only serves <code>vibe.json</code>, screenshots and the manifest.</p>
+    </div>
+  </div>
+</body>
+</html>
